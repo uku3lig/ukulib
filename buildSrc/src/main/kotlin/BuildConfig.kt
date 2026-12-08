@@ -1,13 +1,13 @@
 import org.gradle.api.Project
 
 object BuildConfig {
-    const val MINECRAFT_VERSION: String = "26.4-snapshot-10"
+    const val MINECRAFT_VERSION: String = "26.4"
     const val FABRIC_LOADER_VERSION: String = "0.20.1"
-    const val FABRIC_API_VERSION: String = "0.166.3+26.4"
-    const val NEOFORGE_VERSION: String = "26.3.0.0-beta"
+    const val FABRIC_API_VERSION: String = "0.169.2+26.4"
+    const val NEOFORGE_VERSION: String = "26.4.0.0-beta"
 
     const val TOML4J_VERSION: String = "0.7.2"
-    const val MODMENU_VERSION: String = "21.0.0-beta.1"
+    const val MODMENU_VERSION: String = "22.0.0-beta.2"
 
     const val MOD_VERSION: String = "2.2.1"
 

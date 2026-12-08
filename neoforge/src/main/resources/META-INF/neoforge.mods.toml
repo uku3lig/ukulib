@@ -17,14 +17,14 @@ displayURL = "https://uku3lig.github.io/ukulib"
 [[dependencies.ukulib]]
 modId = "minecraft"
 type = "required"
-versionRange = "[26.3,)"
+versionRange = "[26.4,)"
 ordering = "NONE"
 side = "CLIENT"
 
 [[dependencies.ukulib]]
 modId = "neoforge"
 type = "required"
-versionRange = "[26.3.0.0-beta,)"
+versionRange = "[26.4.0.0-beta,)"
 ordering = "NONE"
 side = "CLIENT"
 
